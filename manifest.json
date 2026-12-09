@@ -1,0 +1,65 @@
+
+{
+  "brand": "Houston Pet Sitters",
+  "version": "1.0",
+  "tagline": "Trusted care. Made simple.",
+  "assets": {
+    "logos": {
+      "official": [
+        "assets/logos/HPS-LOGO-HERITAGE.svg",
+        "assets/logos/HPS-LOGO-HORIZONTAL.svg",
+        "assets/logos/HPS-LOGO-ICON.svg",
+        "assets/logos/HPS-LOGO-MONOGRAM.svg",
+        "assets/logos/HPS-LOGO-WORDMARK.svg"
+      ],
+      "digital": [
+        "assets/logos/HPS-DIGITAL-LOGO-HERITAGE-V1.png",
+        "assets/logos/HPS-DIGITAL-LOGO-HORIZONTAL-V1.png",
+        "assets/logos/HPS-DIGITAL-LOGO-ICON-V1.png",
+        "assets/logos/HPS-DIGITAL-LOGO-MONOGRAM-V1.png",
+        "assets/logos/HPS-DIGITAL-LOGO-WORDMARK-V1.png"
+      ]
+    },
+    "characters": [
+      "assets/characters/HPS-CHAR-BLUEDOG-SITTING-01.png",
+      "assets/characters/HPS-CHAR-ORANGECAT-SITTING-01.png",
+      "assets/characters/HPS-CHAR-BLUEDOG-GREETING-01.png",
+      "assets/characters/HPS-CHAR-ORANGECAT-CURIOUS-01.png",
+      "assets/characters/HPS-CHAR-BLUEDOG-RELAXED-01.png",
+      "assets/characters/HPS-CHAR-ORANGECAT-STRETCHING-01.png",
+      "assets/characters/HPS-CHAR-BLUEDOG-WALKING-01.png",
+      "assets/characters/HPS-CHAR-ORANGECAT-PLAYFUL-01.png"
+    ],
+    "icons": {
+      "general": [
+        "assets/icons/general/HPS-ICON-CALENDAR-01.png",
+        "assets/icons/general/HPS-ICON-CLOCK-01.png",
+        "assets/icons/general/HPS-ICON-LOCATION-01.png",
+        "assets/icons/general/HPS-ICON-CHECKLIST-01.png",
+        "assets/icons/general/HPS-ICON-HOME-NAV-01.png",
+        "assets/icons/general/HPS-ICON-COMPLETED-01.png",
+        "assets/icons/general/HPS-ICON-TEAM-01.png",
+        "assets/icons/general/HPS-ICON-SAFETY-01.png"
+      ],
+      "services": [
+        "assets/icons/services/HPS-ICON-SERVICE-DOG-WALKING-01.png",
+        "assets/icons/services/HPS-ICON-SERVICE-DROP-IN-01.png",
+        "assets/icons/services/HPS-ICON-SERVICE-HOUSE-SITTING-01.png",
+        "assets/icons/services/HPS-ICON-SERVICE-PET-SITTING-01.png",
+        "assets/icons/services/HPS-ICON-SERVICE-BOARDING-01.png",
+        "assets/icons/services/HPS-ICON-SERVICE-PET-WASTE-REMOVAL-01.png"
+      ]
+    },
+    "illustrations": [
+      "assets/illustrations/HPS-ILLUSTRATION-WELCOME-01.png",
+      "assets/illustrations/HPS-ILLUSTRATION-EMPTY-STATE-01.png",
+      "assets/illustrations/HPS-ILLUSTRATION-LOADING-01.png",
+      "assets/illustrations/HPS-ILLUSTRATION-SUCCESS-01.png",
+      "assets/illustrations/HPS-ILLUSTRATION-NOTIFICATION-01.png"
+    ],
+    "references": [
+      "references/HPS-CHARACTER-REFERENCE-V1.png",
+      "references/HPS-3D-ICON-REFERENCE-V1.png"
+    ]
+  }
+}
