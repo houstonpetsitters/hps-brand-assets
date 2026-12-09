@@ -1,0 +1,56 @@
+
+:root {
+  /* HPS Brand Colors */
+  --hps-blue: #0056E0;
+  --hps-orange: #FD8B3D;
+  --hps-navy: #101B37;
+  --hps-aqua: #69E1E7;
+  --hps-azalea: #E56895;
+  --hps-red: #E94444;
+  --hps-white: #FEFEFE;
+
+  /* Interface Colors */
+  --hps-bg: #F4F7FB;
+  --hps-surface: #FFFFFF;
+  --hps-surface-blue: #EAF3FC;
+  --hps-surface-orange: #FFF1E6;
+  --hps-text: #101B37;
+  --hps-text-secondary: #64748B;
+  --hps-text-muted: #94A3B8;
+  --hps-border: #E2E8F0;
+
+  /* Typography */
+  --hps-font-family: 'Inter', Arial, sans-serif;
+  --hps-text-xs: 12px;
+  --hps-text-sm: 14px;
+  --hps-text-base: 16px;
+  --hps-text-lg: 18px;
+  --hps-text-xl: 20px;
+  --hps-text-2xl: 28px;
+  --hps-text-3xl: 32px;
+
+  /* Spacing */
+  --hps-space-1: 4px;
+  --hps-space-2: 8px;
+  --hps-space-3: 12px;
+  --hps-space-4: 16px;
+  --hps-space-5: 20px;
+  --hps-space-6: 24px;
+  --hps-space-8: 32px;
+  --hps-space-10: 40px;
+
+  /* Corners */
+  --hps-radius-sm: 8px;
+  --hps-radius-md: 12px;
+  --hps-radius-lg: 16px;
+  --hps-radius-xl: 20px;
+
+  /* Shadows */
+  --hps-shadow-sm: 0 2px 8px rgba(16, 27, 55, 0.05);
+  --hps-shadow-md: 0 6px 20px rgba(16, 27, 55, 0.08);
+  --hps-shadow-lg: 0 12px 32px rgba(16, 27, 55, 0.10);
+
+  /* Controls */
+  --hps-button-height: 44px;
+  --hps-input-height: 44px;
+}
